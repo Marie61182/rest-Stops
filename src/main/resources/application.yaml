@@ -1,0 +1,14 @@
+spring:
+  datasource:
+    username: rest_stops
+    password: rest_stops
+    url: jdbc:mysql://localhost:3306/rest_stops
+    
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    defer-datasource-initialization: true      
+  sql:
+    init:
+      mode: never     
